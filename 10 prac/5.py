@@ -11,6 +11,9 @@ while True:
     input("Введите вопрос: ")
     print(choice(answer))
     question = input("Хотите ли вы задать ещё один вопрос ? (да/нет): ")
+    while question not in ["да", "нет"]:
+        print("Некоректный ввод")
+        question = input("Хотите ли вы задать ещё один вопрос ? (да/нет): ")
     if question == "да":
         continue
     elif question == "нет":
